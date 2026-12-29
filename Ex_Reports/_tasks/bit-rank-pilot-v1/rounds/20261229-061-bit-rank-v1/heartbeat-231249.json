@@ -1,0 +1,31 @@
+{
+  "round": "20261229-061-bit-rank-v1",
+  "automation_id": "36582572-ab89-45ec-8b23-122c504eb6fc",
+  "trigger": "2026-12-29T15:12:24.888Z",
+  "observed": "2026-12-29T23:12:49+08:00",
+  "primary": {
+    "usedPercent": 70,
+    "windowDurationMins": 300,
+    "resetsAt": 1798563306,
+    "time": 1798557162
+  },
+  "hostname": "autodl-container-b9be4c9ca8-1852b227",
+  "gpu": "GPU-f261dbcf-895c-4cad-821f-d33fe581ca99",
+  "gpu_mib": 0,
+  "compute_pids": [],
+  "free_bytes": 23342125056,
+  "allocated_spatial_bytes": 12223037440,
+  "unfinished_aria2": 3,
+  "download_pids": [
+    1532,
+    1563,
+    1640,
+    1745
+  ],
+  "guard_pid": 2334,
+  "idle_deadline": 1798557854,
+  "round_sha_verified": true,
+  "action": "No checkpoint admission. Next regular wake follows idle deadline, preserve preparation outputs and arm receipt capture.",
+  "increment_bytes": 37981,
+  "private_upload_plus_readback_bytes": 75962
+}

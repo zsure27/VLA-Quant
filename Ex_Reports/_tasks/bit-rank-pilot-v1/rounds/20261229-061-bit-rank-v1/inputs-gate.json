@@ -1,0 +1,12 @@
+{
+  "gate": "PASS_PARENT_INPUTS_ONLY",
+  "teacher": "ed14483c6b27f583fbc77e5fb2b90621c85a5ac2557bd9b1a9e1804298bde852",
+  "historical_adapter": "1ca16b03628abf356a25931a1557f7fd413e33bebb08bdf9ccb656ce348d613f",
+  "student80": 80,
+  "calibration80": 80,
+  "disjoint": true,
+  "calibration_source": "PASS_SVD_CALIBRATION80_SOURCE",
+  "llama": "3aac24cec583a6ef5f60b6ec634a8bd3c8377784c5c63c8cc14cb6790554c52e",
+  "checkpoint_required": "b909ec7ebc9d41890a7b956118763af4a78e408ba7a39106d2be4b3109918340",
+  "parent_tar": "d0956ebefb3adb03d5b4b1cb057c5281e208b54a4b946b4cd109f1dd9121bf39"
+}

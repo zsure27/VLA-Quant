@@ -1,0 +1,19 @@
+{
+  "kind": "standalone synthetic GPU unit test; no checkpoint read, not a model gate",
+  "round": "20261229-061-bit-rank-v1",
+  "hostname": "autodl-container-b9be4c9ca8-1852b227",
+  "gpu_uuid": "GPU-f261dbcf-895c-4cad-821f-d33fe581ca99",
+  "config_sha256": "80ffa271ef590ee0cb17a7665140a0671ab55953e41b91103286258ccd07c868",
+  "argv": [
+    "/root/autodl-tmp/trajectory-drift-20261107/envs/oft/bin/python",
+    "packed_g64.py",
+    "unit02"
+  ],
+  "source_sha256": "b164ad90f83cb920079ac45506d4315d5567819cd3f657cdd0a3e0ad3b5a23e3",
+  "primary": {
+    "usedPercent": 47,
+    "windowDurationMins": 300,
+    "resetsAt": 1798563306,
+    "time": 1798555747
+  }
+}

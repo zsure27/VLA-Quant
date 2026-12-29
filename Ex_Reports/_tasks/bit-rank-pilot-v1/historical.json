@@ -1,0 +1,137 @@
+{
+  "scope": "Historical Spatial development only, task 0-9, reset 20-39, no new model execution",
+  "source_sha256_lf": {
+    "B3-first50-protocol-gate.json": "c9bce5a40bddae4bd8f1c33a4a4b0188eb2a1939013fc235313319e7f5e39e58",
+    "boundary-25-29-v1-first50-protocol-gate.json": "0a9c2cafa8f84dbd06aa8217b1edcd110188ab4e8c2eaa85953afb430c7508d9",
+    "boundary-30-39-v1-first100-protocol-gate.json": "28da4725f638a731f71d7afb7b8a2e05b2da713ef6c35c9487a4310984816ac7",
+    "B3-train1000-artifact.json": "489976277d66984dfa4ea957a4403f863f04778a85db3acab2e3fc2b80a8586f"
+  },
+  "pairs": 200,
+  "successes": {
+    "A4": 30,
+    "B3": 192,
+    "A0": 195,
+    "BF16": 194
+  },
+  "total_queries_including_failures": {
+    "A4": 5169,
+    "B3": 2786,
+    "A0": 2658,
+    "BF16": 2686
+  },
+  "queries_per_success": {
+    "A4": 172.3,
+    "B3": 14.510416666666666,
+    "A0": 13.63076923076923,
+    "BF16": 13.845360824742269
+  },
+  "A0_vs_B3": {
+    "counts": {
+      "both": 188,
+      "A0_only": 7,
+      "B3_only": 4,
+      "neither": 1
+    },
+    "task_reset_except_both": {
+      "A0_only": [
+        [
+          4,
+          21
+        ],
+        [
+          5,
+          20
+        ],
+        [
+          5,
+          27
+        ],
+        [
+          5,
+          28
+        ],
+        [
+          9,
+          26
+        ],
+        [
+          9,
+          27
+        ],
+        [
+          9,
+          36
+        ]
+      ],
+      "B3_only": [
+        [
+          4,
+          20
+        ],
+        [
+          4,
+          29
+        ],
+        [
+          7,
+          23
+        ],
+        [
+          9,
+          33
+        ]
+      ],
+      "neither": [
+        [
+          5,
+          22
+        ]
+      ]
+    },
+    "net_successes_by_task": [
+      0,
+      0,
+      0,
+      0,
+      -1,
+      3,
+      0,
+      -1,
+      0,
+      2
+    ],
+    "difference_pp": 1.5,
+    "task_bootstrap_percentile_95_pp": [
+      -2,
+      5.5
+    ],
+    "exact_two_sided_mcnemar_p_descriptive": 0.548828125,
+    "hindsight_whole_episode_successes": 199,
+    "equal_cost_mean_query_latency_ratio_B3_over_A0": 0.9393782097299685
+  },
+  "language_224_theory_excluding_metadata": {
+    "weights": 6476005376,
+    "w2_mib": 1544,
+    "w4_mib": 3088,
+    "w2_plus_w4_bank_mib": 4632,
+    "BF16_factors_by_rank": {
+      "4": {
+        "parameters": 9994240,
+        "mib": 19.0625,
+        "extra_linear_MAC_percent_per_token": 0.15432723445595856
+      },
+      "8": {
+        "parameters": 19988480,
+        "mib": 38.125,
+        "extra_linear_MAC_percent_per_token": 0.3086544689119171
+      },
+      "16": {
+        "parameters": 39976960,
+        "mib": 76.25,
+        "extra_linear_MAC_percent_per_token": 0.6173089378238342
+      }
+    }
+  },
+  "historical_B3_training_seconds": 361.96045208722353,
+  "deployment_latency_measured": false
+}

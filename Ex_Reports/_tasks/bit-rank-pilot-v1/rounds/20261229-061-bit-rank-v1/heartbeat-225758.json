@@ -1,0 +1,32 @@
+{
+  "round": "20261229-061-bit-rank-v1",
+  "automation_id": "36582572-ab89-45ec-8b23-122c504eb6fc",
+  "trigger": "2026-12-29T14:57:24.627Z",
+  "status": "ACTIVE",
+  "interval_min": 15,
+  "observed": "2026-12-29T22:57:58+08:00",
+  "primary": {
+    "usedPercent": 68,
+    "windowDurationMins": 300,
+    "resetsAt": 1798563306,
+    "time": 1798556269
+  },
+  "hostname": "autodl-container-b9be4c9ca8-1852b227",
+  "gpu": "GPU-f261dbcf-895c-4cad-821f-d33fe581ca99",
+  "gpu_mib": 0,
+  "compute_pids": [],
+  "free_bytes": 29902565376,
+  "allocated_spatial_bytes": 5662597120,
+  "unfinished_aria2": 4,
+  "download_pids": [
+    1532,
+    1556,
+    1563,
+    1640,
+    1745
+  ],
+  "guard_pid": 2334,
+  "idle_deadline": 1798557854,
+  "round_sha_verified": true,
+  "action": "Download ongoing. No checkpoint admission or new launch. Next check before idle deadline, prepare closure evidence if still incomplete."
+}
