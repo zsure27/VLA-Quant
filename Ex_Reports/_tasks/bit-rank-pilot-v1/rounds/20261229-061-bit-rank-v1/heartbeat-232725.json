@@ -1,0 +1,19 @@
+{
+  "trigger": "2026-12-29T15:27:25.739Z",
+  "automation_id": "36582572-ab89-45ec-8b23-122c504eb6fc",
+  "primary": {
+    "usedPercent": 80,
+    "windowDurationMins": 300,
+    "resetsAt": 1798563306,
+    "time": 1798558064
+  },
+  "round_id": "20261229-061-bit-rank-v1",
+  "idle_seconds_to_request": 1800.333,
+  "reason": "30m GPU idle deadline after branch01, no further stage launch",
+  "final_remote_observation": "Guard confirmed GPU idle before native request. No post-shutdown query or inferred billing status. Last controller disk sample in heartbeat-231249.json.",
+  "startup_required_sha256": "b909ec7ebc9d41890a7b956118763af4a78e408ba7a39106d2be4b3109918340",
+  "checkpoint_verified": false,
+  "preclosure_commit": "8e4f08cad215841b655df04fda09a0a276b97c8e",
+  "checkpoint_shards_present_by_name": 4,
+  "private_archive_sha256": "9c81895a513c9af13728711359cfe21e659f0e33fe1fcf69b83f58e84b8f3971"
+}

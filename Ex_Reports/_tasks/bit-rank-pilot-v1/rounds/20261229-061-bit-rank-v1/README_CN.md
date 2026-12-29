@@ -14,3 +14,9 @@
 23:12:49 实测三片权重尚在下载，GPU 无计算进程。未放行 BF16 教师重放。下一次常规检查晚于空闲保护期限，本次预先备份。已实测 37,981 字节增量私有上传并完整下载核验，见 private-restore.json。仅包含预检源码、控制材料、状态和两项算子数据。7B 权重由公开固定 revision 恢复，训练父包保留私有 SHA 引用。没有新模型或新轨迹。
 
 本机一次性只读事件接收已建立，.local/bit-rank-receipt-ready.json 记录控制端 PID。下次优先核验 .local/bit-rank-shutdown-receipt.json 和 .local/bit-rank-idle-recovery.json 或 .local/bit-rank-idle-skip.json。必须核对时间、主机和原生请求，不得用断连推断已停机或停费。
+
+### 本轮已终止
+
+北京时间 23:24:14，本轮 GPU 空闲保护到期。关机前 GPU 空闲检查通过，原生请求 execute=true，supervisor 762，主机及程序哈希与 dry-run 相符。见 shutdown-receipt.json 和 idle-recovery.json。未独立核验平台 OFF 或计费。23:27 心跳读取的是事件回执，未重连或重启服务器。Windows 保持开启。
+
+四个 Spatial 权重分片均已列出，目录快照未见 .aria2 文件。未取得全模型 SHA 通过证据。下次授权后先在旧控制目录的 spatial 子目录核对 22 项文件清单与历史 checkpoint_identity，再独立注册新轮。只修复不匹配项，先过 BF16 教师复核再开展其他模型测试。不得复用本轮授权、进程和保护器。算子实验不用重跑。
