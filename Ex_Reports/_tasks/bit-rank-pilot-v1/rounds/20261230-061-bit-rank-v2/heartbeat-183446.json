@@ -1,0 +1,61 @@
+{
+  "id": "0f41b9cd-c66a-40b1-8862-9fd1711d1baa",
+  "round": "20261230-061-bit-rank-v2",
+  "trigger": "2026-12-30T10:34:28.042Z",
+  "primary": {
+    "usedPercent": 69,
+    "windowDurationMins": 300,
+    "resetsAt": 1798631952,
+    "time": 1798626876
+  },
+  "observed": "2026-12-30T18:34:46+08:00",
+  "gpu_mib": 0,
+  "disk_free": 17088712704,
+  "guard": 1776,
+  "replay01": {
+    "exit": 0,
+    "gate": "PASS_MATCHED_NATIVE_REPLAY_80",
+    "unique_per_path": 124,
+    "midpoints": 80,
+    "branch": 60,
+    "steps": 640,
+    "sha256": "657c40e3893241ed3054e25dc92b4d80ed978f1706ee704c8b2d354a75c5020c",
+    "command_translation_rotation_gripper_disagreement_counts": {
+      "N": [
+        0.30681571,
+        0.07034043,
+        31
+      ],
+      "P": [
+        0.11927968,
+        0.02625704,
+        6
+      ],
+      "L": [
+        0.15269663,
+        0.03511455,
+        7
+      ],
+      "R": [
+        0.15954783,
+        0.03541444,
+        6
+      ],
+      "H": [
+        0.11235909,
+        0.02556312,
+        4
+      ]
+    }
+  },
+  "branch60": {
+    "pid": 14447,
+    "primary": {
+      "usedPercent": 70,
+      "windowDurationMins": 300,
+      "resetsAt": 1798631952,
+      "time": 1798626924
+    },
+    "plan_file_sha256": "3ad0f28f46bab14310e3d720c9ae1362894136b5d48757830ba12c4ea986af14"
+  }
+}

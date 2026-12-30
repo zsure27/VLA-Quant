@@ -1,0 +1,22 @@
+{
+  "hostname": "autodl-container-b9be4c9ca8-1852b227",
+  "gpu": "GPU-f261dbcf-895c-4cad-821f-d33fe581ca99",
+  "round": "20261230-061-bit-rank-v2",
+  "config_sha256": "60f53c27136fcbc35dd6118e83f45077253899584b26faf94825402b436a7262",
+  "round_sha256": "331484b2eadebe2f89ba8d9e408f109acc27bf8c2d36b28cf2f7c3e4204d7063",
+  "source_sha256": "7b3308787290488a1458f07ce9fb1bb801286c57a3e22f74f33a0ed0b5b5bd94",
+  "plan_sha256": "ce8463dd9115b291a0edacb7b3baad0211569cbcca503d470c1ac9e85dc7ca4e",
+  "argv": [
+    "/root/autodl-tmp/trajectory-drift-20261107/envs/oft/bin/python",
+    "/root/autodl-tmp/trajectory-drift-20261107/control/20261230-061-bit-rank-v2/calibration.py",
+    "teacher01",
+    "/root/autodl-tmp/trajectory-drift-20261107/control/20261230-061-bit-rank-v2/cal01"
+  ],
+  "primary": {
+    "usedPercent": 16,
+    "windowDurationMins": 300,
+    "resetsAt": 1798631952,
+    "time": 1798614114
+  },
+  "scope": "single bounded preflight, no closure without controller"
+}

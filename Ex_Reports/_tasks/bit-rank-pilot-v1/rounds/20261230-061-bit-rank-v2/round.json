@@ -1,0 +1,83 @@
+{
+  "round_id": "20261230-061-bit-rank-v2",
+  "server_id": "061",
+  "hostname": "autodl-container-b9be4c9ca8-1852b227",
+  "gpu_uuid": "GPU-f261dbcf-895c-4cad-821f-d33fe581ca99",
+  "task": "bit-rank-pilot-v1",
+  "base": "moojink/openvla-7b-oft-finetuned-libero-spatial",
+  "revision": "6d0231af0e48c5985f1ff86908f4674b84bc049b",
+  "suite": "libero_spatial",
+  "tasks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "train": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "dev": [
+    5,
+    15
+  ],
+  "closed_loop": [
+    25,
+    35
+  ],
+  "seed": 7,
+  "awq_lang_g": 64,
+  "vision": "fixed A4 W2",
+  "activation_bits": 16,
+  "paths": {
+    "N": [
+      2,
+      0
+    ],
+    "P": [
+      4,
+      0
+    ],
+    "L": [
+      2,
+      8
+    ],
+    "R": [
+      2,
+      16
+    ],
+    "H": [
+      4,
+      8
+    ],
+    "T": [
+      16,
+      0
+    ]
+  },
+  "stage0": "Synthetic seeded G64 W2/W4 pack, fused decode BF16 dot on OFT shapes and r8/r16 branch regression, no claim of AWQ or deployment performance",
+  "stage1": "Offline BF16 replay current vs original cache, matched AWQ calibration, N P L then R H. Verify all model and data identities first.",
+  "stage2": "Native block interventions after restoration test and strict gate",
+  "heartbeat": null,
+  "minutes": 15,
+  "idle_minutes": 30,
+  "stop_remaining": 15,
+  "close_remaining": 10,
+  "shutdown": "061 only, no Windows",
+  "backup_budget_GiB": 2,
+  "parent": "20261229-061-bit-rank-v1",
+  "primary_at_registration": {
+    "usedPercent": 11,
+    "windowDurationMins": 300,
+    "resetsAt": 1798631952,
+    "time": 1798614007
+  }
+}

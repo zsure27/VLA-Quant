@@ -1,0 +1,37 @@
+{
+  "id": "0f41b9cd-c66a-40b1-8862-9fd1711d1baa",
+  "round": "20261230-061-bit-rank-v2",
+  "trigger": "2026-12-30T10:49:28.204Z",
+  "primary": {
+    "usedPercent": 72,
+    "windowDurationMins": 300,
+    "resetsAt": 1798631952,
+    "time": 1798627785
+  },
+  "observed": "2026-12-30T18:49:54+08:00",
+  "gpu_mib": 0,
+  "disk_free": 17082150912,
+  "guard": 1776,
+  "branch60": {
+    "exit": 0,
+    "gate": "PASS_PAIRED_SINGLE_CHUNK_60",
+    "seconds": 765.3860276043415,
+    "verified": 120,
+    "success": {
+      "L": 60,
+      "R": 60,
+      "H": 60
+    },
+    "remaining_queries": {
+      "L": 558,
+      "R": 562,
+      "H": 566
+    }
+  },
+  "closure_primary": {
+    "usedPercent": 80,
+    "windowDurationMins": 300,
+    "resetsAt": 1798631952,
+    "time": 1798628015
+  }
+}

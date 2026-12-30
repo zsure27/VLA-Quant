@@ -1,0 +1,25 @@
+{
+  "id": "0f41b9cd-c66a-40b1-8862-9fd1711d1baa",
+  "round": "20261230-061-bit-rank-v2",
+  "trigger": "2026-12-30T07:15:25.306Z",
+  "observed": "2026-12-30T15:15:54+08:00",
+  "primary": {
+    "usedPercent": 21,
+    "windowDurationMins": 300,
+    "resetsAt": 1798631952,
+    "time": 1798614944
+  },
+  "gpu": "GPU-f261dbcf-895c-4cad-821f-d33fe581ca99",
+  "gpu_mib": 15515,
+  "util_percent": 61,
+  "disk_free": 18951979008,
+  "guard": 1776,
+  "controller": 1728,
+  "worker": 2685,
+  "verified_profiles": [
+    "w2g64",
+    "w2g128"
+  ],
+  "active": "cal01/w4g64",
+  "action": "Continue existing calibration, wait for complete gate."
+}

@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "config_sha256": "90cfacdbb02c8414c0623d46563cfab8e79c0396087df2a1b8f6e3622bb11b91",
+  "config": {
+    "schema_version": 1,
+    "task": {
+      "id": "bit-rank-pilot-v1",
+      "name_zh": "权重升位与低秩补偿的状态选择实验",
+      "started_at": "2026-12-15T15:19:00+08:00",
+      "hypothesis": "Offline BF16 replay current vs original cache, matched AWQ calibration, N P L then R H. Verify all model and data identities first.",
+      "changed_variable": "bit and rank"
+    },
+    "model": {
+      "checkpoint": "/root/autodl-tmp/trajectory-drift-20261107/control/20261230-061-bit-rank-v2/spatial",
+      "identity_sha256": "b909ec7ebc9d41890a7b956118763af4a78e408ba7a39106d2be4b3109918340"
+    },
+    "quantization": {
+      "method": "awq",
+      "weight_bits": 2,
+      "activation_bits": 16,
+      "paths": {
+        "N": [
+          2,
+          0
+        ],
+        "P": [
+          4,
+          0
+        ],
+        "L": [
+          2,
+          8
+        ],
+        "R": [
+          2,
+          16
+        ],
+        "H": [
+          4,
+          8
+        ],
+        "T": [
+          16,
+          0
+        ]
+      }
+    },
+    "finetuning": {
+      "method": "none"
+    },
+    "evaluation": {
+      "suites": [
+        {
+          "name": "libero_spatial",
+          "role": "development",
+          "reset_offset": 5,
+          "resets_per_task": 1
+        }
+      ],
+      "scope": "preflight only; no reset executed"
+    },
+    "control": {
+      "heartbeat_seconds": 900,
+      "stop_expansion_remaining_percent": 15,
+      "close_remaining_percent": 10,
+      "shutdown_provider": "autodl_native",
+      "git_sync_argv": [
+        "git",
+        "status"
+      ],
+      "backup_argv": [
+        "sha256sum",
+        "round.json"
+      ],
+      "controller": "external Codex handles actual closure once per round"
+    },
+    "binding": {
+      "id": "teacher01",
+      "quantizers": [
+        "awq"
+      ],
+      "strategies": [
+        "none"
+      ],
+      "verified_suites": [
+        "libero_spatial"
+      ],
+      "gate_files": [
+        {
+          "path": "/root/autodl-tmp/trajectory-drift-20261107/control/20261230-061-bit-rank-v2/inputs-gate.json",
+          "expected_gate": "PASS_PARENT_INPUTS_ONLY",
+          "sha256": "5c34332b0168c516830d58490a960a6735531446b1efe11469be348525d27920"
+        }
+      ],
+      "evaluation_argv": [
+        "{python}",
+        "/root/autodl-tmp/trajectory-drift-20261107/control/20261230-061-bit-rank-v2/teacher_replay.py",
+        "{run_dir}"
+      ]
+    }
+  },
+  "run_dir": "/root/autodl-tmp/trajectory-drift-20261107/control/20261230-061-bit-rank-v2/teacher01",
+  "repo": "/root/autodl-tmp/trajectory-drift-20261107/code",
+  "stages": [
+    {
+      "id": "eval-libero_spatial",
+      "argv": [
+        "/root/autodl-tmp/trajectory-drift-20261107/envs/oft/bin/python",
+        "/root/autodl-tmp/trajectory-drift-20261107/control/20261230-061-bit-rank-v2/teacher_replay.py",
+        "/root/autodl-tmp/trajectory-drift-20261107/control/20261230-061-bit-rank-v2/teacher01"
+      ],
+      "cwd": "/root/autodl-tmp/trajectory-drift-20261107/code"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "/root/autodl-tmp/trajectory-drift-20261107/control/20261230-061-bit-rank-v2/inputs-gate.json",
+      "expected_gate": "PASS_PARENT_INPUTS_ONLY",
+      "sha256": "5c34332b0168c516830d58490a960a6735531446b1efe11469be348525d27920"
+    }
+  ],
+  "source_sha256": {
+    "/root/autodl-tmp/trajectory-drift-20261107/code/qvla/infra/__init__.py": "6f9ea1dcd14fe7d2ccd2e6ebaf6dc08ba37c680b02ac0f3f80090d02b16463d0",
+    "/root/autodl-tmp/trajectory-drift-20261107/code/qvla/infra/__main__.py": "f82de6a5b2399cc7dc2418e8f230e35d803ff5ab9a4914a270b1256c095ae02d",
+    "/root/autodl-tmp/trajectory-drift-20261107/code/qvla/infra/common.py": "75bf3b9bbf27e18c448ee07454c9a47eb408ed49078cadff9d16d04b5c095dc0",
+    "/root/autodl-tmp/trajectory-drift-20261107/code/qvla/infra/config.py": "5bdb514b9cd1341753e2615bc92f1750b9223a744291a74727630af3e2b954fb",
+    "/root/autodl-tmp/trajectory-drift-20261107/code/qvla/infra/data.py": "032c3bab844b36934bfb67135e85a155e845c7d2d6f2f77e649087316d17efe2",
+    "/root/autodl-tmp/trajectory-drift-20261107/code/qvla/infra/lifecycle.py": "651b3b7e27a164020137da1c983b56231f8ca984d1996b008b10b1fb3aa42b77",
+    "/root/autodl-tmp/trajectory-drift-20261107/code/qvla/infra/metrics.py": "b44fe5068dc469837f06ccdd01518f71503e84e2c40e0213212d7dbac286c7ef",
+    "/root/autodl-tmp/trajectory-drift-20261107/code/qvla/infra/plan.py": "95705e9f76088780bffab504454796b97529f5a6406dd5c9a64d649bd2d0a9f4",
+    "/root/autodl-tmp/trajectory-drift-20261107/code/qvla/infra/registry.py": "b9dc5a9d5e4df6793cbd5b6992fb70c4cf55e0d1aed4b18f4fb260abba7a6417",
+    "/root/autodl-tmp/trajectory-drift-20261107/code/qvla/infra/report.py": "dc75b60b8bb9b709062ab73fe61006ffd8db17cda8ed15a935a92a0d311d0021",
+    "/root/autodl-tmp/trajectory-drift-20261107/code/qvla/infra/runner.py": "763dfb27357a3062e9781f0c1ae3208aaa5c13a61fa6ee230900c045a48656ab"
+  },
+  "note": "CPU plan compilation is not a model/numerical gate",
+  "git_commit": "81a3c1339adcf07c50e586eb08c568a84c30d57b",
+  "plan_sha256": "1613bbad352a8ccffe5e5655162bbfddd94ed8afc16081b311ba0d4a63382c47"
+}

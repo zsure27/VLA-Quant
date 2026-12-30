@@ -1,0 +1,29 @@
+{
+  "id": "0f41b9cd-c66a-40b1-8862-9fd1711d1baa",
+  "round": "20261230-061-bit-rank-v2",
+  "trigger": "2026-12-30T09:19:27.631Z",
+  "primary": {
+    "usedPercent": 53,
+    "windowDurationMins": 300,
+    "resetsAt": 1798631952,
+    "time": 1798622381
+  },
+  "observed": "2026-12-30T17:19:50+08:00",
+  "gpu_mib": 0,
+  "disk_free": 17454170112,
+  "guard": 1776,
+  "initH01": {
+    "exit": 0,
+    "gate": "PASS_H_R8_INIT_ONLY",
+    "same_samples_and_vision_as_L": true,
+    "same_base_as_P": true,
+    "sha256": "b771bf7388c1656e50edd9f65b2fe4f3b196c73b0e459d0ffc30056552c668ae",
+    "peak": 16450279936,
+    "seconds": 77.70819425582886
+  },
+  "smokeH01": {
+    "pid": 9263,
+    "start": 1798622418.5980392,
+    "plan_file_sha256": "588b30242fdadd35a07136dad1f5193ecd0f7bbbb5c9f3a832c906c854e36de3"
+  }
+}

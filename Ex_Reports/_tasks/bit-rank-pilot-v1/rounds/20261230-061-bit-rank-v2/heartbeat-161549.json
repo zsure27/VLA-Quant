@@ -1,0 +1,30 @@
+{
+  "id": "0f41b9cd-c66a-40b1-8862-9fd1711d1baa",
+  "round": "20261230-061-bit-rank-v2",
+  "trigger": "2026-12-30T08:15:27.509Z",
+  "primary": {
+    "usedPercent": 45,
+    "windowDurationMins": 300,
+    "resetsAt": 1798631952,
+    "time": 1798618542
+  },
+  "observed": "2026-12-30T16:15:49+08:00",
+  "gpu_mib": 0,
+  "disk_free": 18215821312,
+  "guard": 1776,
+  "train01": {
+    "exit": 0,
+    "gate": "PASS_L_TRAIN1000",
+    "steps": 1000,
+    "adapter": "a1680533c38d01537e95f0d18c5a4b2a6a794156e73187a6a79f4c76e960f701",
+    "peak": 19310084608,
+    "seconds": 383.4334739819169,
+    "training_and_checks_seconds": 330.59011927992105
+  },
+  "initR01": {
+    "pid": 6288,
+    "python": 6290,
+    "gpu_mib": 4379,
+    "plan_file_sha256": "a76478f95dd1f83547165de3b3dd96606720d31d3801e9f4be4be8228dd38002"
+  }
+}

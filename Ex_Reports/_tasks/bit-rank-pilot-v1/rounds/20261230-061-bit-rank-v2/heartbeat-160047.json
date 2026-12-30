@@ -1,0 +1,31 @@
+{
+  "id": "0f41b9cd-c66a-40b1-8862-9fd1711d1baa",
+  "round": "20261230-061-bit-rank-v2",
+  "trigger": "2026-12-30T08:00:25.325Z",
+  "observed": "2026-12-30T16:00:47+08:00",
+  "primary": {
+    "usedPercent": 43,
+    "windowDurationMins": 300,
+    "resetsAt": 1798631952,
+    "time": 1798617638
+  },
+  "gpu": "GPU-f261dbcf-895c-4cad-821f-d33fe581ca99",
+  "gpu_mib": 0,
+  "compute_pids": [],
+  "disk_free": 18456735744,
+  "guard": 1776,
+  "smoke01": {
+    "exit": 0,
+    "gate": "PASS_L_SMOKE10",
+    "adapter": "d07d337494313f12eb732d796cba04d35d118029e919d6d0f13c5fb9bab0e653",
+    "seconds": 105.46572993695736,
+    "peak": 19309169152
+  },
+  "train01": {
+    "pid": 5560,
+    "start": 1798617676.1883008,
+    "steps": 1000,
+    "plan_file_sha256": "520ebf08c81d3b59f9282c3aa5e89a473b55f940128ae066934870fd61cd04ba",
+    "config": "27b87be79b339dc363e89cafd9f0e987a37477910d471bb898514e98e28610fb"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "task": {
+    "id": "bit-rank-pilot-v1",
+    "name_zh": "\u6743\u91cd\u5347\u4f4d\u4e0e\u4f4e\u79e9\u8865\u507f\u7684\u72b6\u6001\u9009\u62e9\u5b9e\u9a8c",
+    "started_at": "2026-12-15T15:19:00+08:00",
+    "hypothesis": "Offline BF16 replay current vs original cache, matched AWQ calibration, N P L then R H. Verify all model and data identities first.",
+    "changed_variable": "bit and rank"
+  },
+  "model": {
+    "checkpoint": "/root/autodl-tmp/trajectory-drift-20261107/control/20261230-061-bit-rank-v2/spatial",
+    "identity_sha256": "b909ec7ebc9d41890a7b956118763af4a78e408ba7a39106d2be4b3109918340"
+  },
+  "quantization": {
+    "method": "awq",
+    "weight_bits": 2,
+    "activation_bits": 16,
+    "paths": {
+      "N": [
+        2,
+        0
+      ],
+      "P": [
+        4,
+        0
+      ],
+      "L": [
+        2,
+        8
+      ],
+      "R": [
+        2,
+        16
+      ],
+      "H": [
+        4,
+        8
+      ],
+      "T": [
+        16,
+        0
+      ]
+    }
+  },
+  "finetuning": {
+    "method": "none"
+  },
+  "evaluation": {
+    "suites": [
+      {
+        "name": "libero_spatial",
+        "role": "development",
+        "reset_offset": 5,
+        "resets_per_task": 1
+      }
+    ],
+    "scope": "preflight only; no reset executed"
+  },
+  "control": {
+    "heartbeat_seconds": 900,
+    "stop_expansion_remaining_percent": 15,
+    "close_remaining_percent": 10,
+    "shutdown_provider": "autodl_native",
+    "git_sync_argv": [
+      "git",
+      "status"
+    ],
+    "backup_argv": [
+      "sha256sum",
+      "round.json"
+    ],
+    "controller": "external Codex handles actual closure once per round"
+  },
+  "binding": {
+    "id": "teacher01",
+    "quantizers": [
+      "awq"
+    ],
+    "strategies": [
+      "none"
+    ],
+    "verified_suites": [
+      "libero_spatial"
+    ],
+    "gate_files": [
+      {
+        "path": "/root/autodl-tmp/trajectory-drift-20261107/control/20261230-061-bit-rank-v2/inputs-gate.json",
+        "expected_gate": "PASS_PARENT_INPUTS_ONLY",
+        "sha256": "5c34332b0168c516830d58490a960a6735531446b1efe11469be348525d27920"
+      }
+    ],
+    "evaluation_argv": [
+      "{python}",
+      "/root/autodl-tmp/trajectory-drift-20261107/control/20261230-061-bit-rank-v2/teacher_replay.py",
+      "{run_dir}"
+    ]
+  }
+}

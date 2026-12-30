@@ -1,0 +1,503 @@
+{
+  "gate": "PASS_SPATIAL_BF16_TEACHER_REPLAY",
+  "teacher": "ed14483c6b27f583fbc77e5fb2b90621c85a5ac2557bd9b1a9e1804298bde852",
+  "n": 80,
+  "repeats": 2,
+  "checkpoint": "b909ec7ebc9d41890a7b956118763af4a78e408ba7a39106d2be4b3109918340",
+  "rows": [
+    {
+      "name": "sample-00000.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00001.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00002.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00003.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00004.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00005.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00006.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00007.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00008.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00009.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00010.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00011.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00012.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00013.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00014.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00015.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00016.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00017.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00018.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00019.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00020.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00021.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00022.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00023.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00024.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00025.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00026.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00027.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00028.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00029.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00030.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00031.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00032.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00033.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00034.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00035.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00036.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00037.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00038.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00039.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00040.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00041.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00042.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00043.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00044.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00045.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00046.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00047.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00048.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00049.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00050.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00051.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00052.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00053.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00054.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00055.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00056.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00057.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00058.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00059.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00060.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00061.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00062.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00063.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00064.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00065.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00066.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00067.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00068.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00069.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00070.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00071.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00072.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00073.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00074.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00075.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00076.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00077.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00078.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00079.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00000.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "sample-00079.npz",
+      "input_match": true,
+      "target_match": true,
+      "max_abs": 0.0
+    }
+  ],
+  "elapsed_s_including_load": 48.41978906840086,
+  "peak_bytes": 15767663616
+}
