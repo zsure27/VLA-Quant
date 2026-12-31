@@ -1,0 +1,55 @@
+{
+  "id": "ccfcc269-f6e7-4daf-8b23-96babbf5ca22",
+  "round": "20261231-061-bit-rank-v3",
+  "trigger": "2026-12-31T06:48:13.810Z",
+  "primary": {
+    "usedPercent": 22,
+    "windowDurationMins": 300,
+    "resetsAt": 1798715814,
+    "time": 1798699709
+  },
+  "observed": "2026-12-31T14:48:32+08:00",
+  "gpu_mib": 0,
+  "disk_free": 16862031872,
+  "guard": 1400,
+  "replay01": {
+    "exit": 0,
+    "gate": "PASS_MATCHED_NATIVE_REPLAY_80",
+    "unique_per_path": 126,
+    "midpoints": 80,
+    "steps": 640,
+    "sha256": "02c0abe54d05e7a64504814462a8144b07c90f7deb552495cc3982bc96780b7e",
+    "command_translation_rotation_gripper_disagreement_counts": {
+      "N": [
+        0.31313469,
+        0.06726068,
+        21
+      ],
+      "P": [
+        0.10972111,
+        0.02500765,
+        6
+      ],
+      "L": [
+        0.1529484,
+        0.03366824,
+        6
+      ],
+      "R": [
+        0.15566425,
+        0.03404946,
+        6
+      ],
+      "H": [
+        0.10459892,
+        0.02371888,
+        6
+      ]
+    }
+  },
+  "branch60": {
+    "pid": 4363,
+    "start": 1798699738.7161617,
+    "plan_file_sha256": "772e9e54d3c62bbbab28cc6f538d7924ea06c173cdc5246efe37f135d751916e"
+  }
+}

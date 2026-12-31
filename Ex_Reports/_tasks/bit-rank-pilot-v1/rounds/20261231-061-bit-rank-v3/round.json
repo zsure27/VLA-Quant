@@ -1,0 +1,83 @@
+{
+  "round_id": "20261231-061-bit-rank-v3",
+  "server_id": "061",
+  "hostname": "autodl-container-b9be4c9ca8-1852b227",
+  "gpu_uuid": "GPU-e82e143d-7938-5a2f-aea4-56c7f962e5e3",
+  "task": "bit-rank-pilot-v1",
+  "base": "moojink/openvla-7b-oft-finetuned-libero-spatial",
+  "revision": "6d0231af0e48c5985f1ff86908f4674b84bc049b",
+  "suite": "libero_spatial",
+  "tasks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "train": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "dev": [
+    6,
+    16
+  ],
+  "closed_loop": [
+    25,
+    35
+  ],
+  "seed": 7,
+  "awq_lang_g": 64,
+  "vision": "fixed A4 W2",
+  "activation_bits": 16,
+  "paths": {
+    "N": [
+      2,
+      0
+    ],
+    "P": [
+      4,
+      0
+    ],
+    "L": [
+      2,
+      8
+    ],
+    "R": [
+      2,
+      16
+    ],
+    "H": [
+      4,
+      8
+    ],
+    "T": [
+      16,
+      0
+    ]
+  },
+  "stage0": "Independent Spatial L reconstruction all tasks resets 6,16 only",
+  "stage1": "Matched replay and single chunk paired interventions conditional on exact restoration",
+  "stage2": "No selector or reserved reset evaluation",
+  "heartbeat": "ccfcc269-f6e7-4daf-8b23-96babbf5ca22",
+  "minutes": 15,
+  "idle_minutes": 30,
+  "stop_remaining": 15,
+  "close_remaining": 10,
+  "shutdown": "061 only, no Windows",
+  "backup_budget_GiB": 2,
+  "parent": "20261230-061-bit-rank-v2",
+  "primary_at_registration": {
+    "usedPercent": 13,
+    "windowDurationMins": 300,
+    "resetsAt": 1798715814,
+    "time": 1798697938
+  }
+}
